@@ -1,0 +1,3 @@
+universe,stocks with an s-score per day,long positions per day,short positions per day,days a position stays open,"median half-life, days",% of stocks with a fast half-life
+top 500,497.9941,94.0550,82.1063,10.1088,5.3457,99.0390
+top 1000,993.6863,186.4441,163.8406,9.9920,5.3655,99.0045

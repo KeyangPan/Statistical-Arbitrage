@@ -1,0 +1,5 @@
+universe,factors,alpha % per year,alpha NW t-stat,slope on Mkt-RF,t-stat of Mkt-RF,slope on ST_Rev,t-stat of ST_Rev,R^2,slope on 5-day reversal,t-stat of 5-day reversal
+top 500,market + Ken French short-term reversal,2.1160,1.5419,0.0107,0.9031,0.2827,8.3963,0.3115,,
+top 500,market + our 5-day reversal,-0.1381,-0.0960,0.0476,4.6303,,,0.3276,0.2351,8.2264
+top 1000,market + Ken French short-term reversal,3.5723,2.6850,0.0164,1.2431,0.3067,7.5221,0.3631,,
+top 1000,market + our 5-day reversal,1.1364,0.8206,0.0539,5.0769,,,0.3760,0.2484,7.5520

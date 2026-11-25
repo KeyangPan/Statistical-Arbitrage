@@ -1,0 +1,13 @@
+universe,strategy,execution,mean % per year,volatility % per year,Sharpe,t-stat,NW t-stat,max drawdown %,market beta
+top 500,s-score,same close,5.3293,8.3393,0.6391,2.9141,2.8775,-25.7729,0.1110
+top 500,s-score,next open,4.2340,8.0386,0.5267,2.4018,2.3245,-25.1185,0.0858
+top 500,s-score,next close,5.1817,7.9253,0.6538,2.9814,2.9272,-20.9904,0.0953
+top 500,5-day reversal,same close,17.0286,18.5101,0.9200,4.1950,4.4141,-41.6037,0.2329
+top 500,5-day reversal,next open,15.6524,18.5476,0.8439,3.8482,3.9313,-40.1916,0.1624
+top 500,5-day reversal,next close,15.7069,17.9451,0.8753,3.9913,3.7715,-37.8833,0.2018
+top 1000,s-score,same close,7.1694,8.4291,0.8506,3.8785,3.8122,-24.1260,0.1205
+top 1000,s-score,next open,6.0037,8.1406,0.7375,3.3630,3.2399,-23.5167,0.0978
+top 1000,s-score,next close,6.6209,8.0163,0.8259,3.7662,3.6645,-19.7369,0.1020
+top 1000,5-day reversal,same close,16.9012,18.8956,0.8945,4.0787,4.2439,-46.6690,0.2551
+top 1000,5-day reversal,next open,15.9797,18.9463,0.8434,3.8460,3.8278,-46.4354,0.1767
+top 1000,5-day reversal,next close,16.7356,18.4272,0.9082,4.1414,3.8198,-42.0141,0.2270

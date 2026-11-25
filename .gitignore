@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets and data (never commit: the cache holds per-stock data built from Sharadar)
+.env
+data/
+cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS Finder files
+.DS_Store
